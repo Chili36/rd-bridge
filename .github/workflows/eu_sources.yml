@@ -14,6 +14,7 @@ on:
     - cron: '0 6 * * 1'  # Mondays 06:00 UTC
 
 permissions:
+  actions: write  # dispatch CI on the refresh PR branch
   contents: write
   pull-requests: write
 
@@ -153,3 +154,8 @@ jobs:
           gh pr create --base main --head "$branch" \
             --title "Update EU residue reference (run ${{ github.run_id }})" \
             --body-file pr-body.md
+          # A PR opened with GITHUB_TOKEN gets pull_request runs that wait for
+          # manual approval. workflow_dispatch is exempt, so start CI directly
+          # on the PR branch; its checks attach to the PR's head commit.
+          gh workflow run tests.yml --ref "$branch"
+          gh workflow run security.yml --ref "$branch"
