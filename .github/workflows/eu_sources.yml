@@ -14,7 +14,6 @@ on:
     - cron: '0 6 * * 1'  # Mondays 06:00 UTC
 
 permissions:
-  actions: write  # dispatch CI on the refresh PR branch
   contents: write
   pull-requests: write
 
@@ -113,7 +112,9 @@ jobs:
           if-no-files-found: ignore
       - name: Open pull request for updated EU reference data
         env:
-          GH_TOKEN: ${{ github.token }}
+          # A PR pushed/opened with GITHUB_TOKEN gets pull_request runs that wait
+          # for manual approval; a PAT (fine-grained, this repo only) does not.
+          GH_TOKEN: ${{ secrets.REFRESH_PR_TOKEN }}
         shell: bash
         run: |
           git add data/
@@ -126,7 +127,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$branch"
           git commit -m "Refresh EU residue/PARAM reference (run ${{ github.run_id }})"
-          git push origin "$branch"
+          # Clear checkout's GITHUB_TOKEN auth header so the push uses the PAT.
+          git -c http.https://github.com/.extraheader= push \
+            "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" "$branch"
           {
             echo "## EU reference refresh"
             echo
@@ -154,8 +157,3 @@ jobs:
           gh pr create --base main --head "$branch" \
             --title "Update EU residue reference (run ${{ github.run_id }})" \
             --body-file pr-body.md
-          # A PR opened with GITHUB_TOKEN gets pull_request runs that wait for
-          # manual approval. workflow_dispatch is exempt, so start CI directly
-          # on the PR branch; its checks attach to the PR's head commit.
-          gh workflow run tests.yml --ref "$branch"
-          gh workflow run security.yml --ref "$branch"
