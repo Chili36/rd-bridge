@@ -40,15 +40,22 @@ def download(url: str, path: str, timeout: int = 600) -> str:
     return path
 
 
-def get_json(url: str, attempts: int = 4) -> dict:
+def get_json(url: str, attempts: int = 6, base_delay: float = 10, fetch=None, sleep=time.sleep) -> dict:
+    """Fetch JSON, retrying with exponential backoff (10, 20, 40, 80, 160 s by default).
+
+    The API has gone unresponsive for several minutes at a time, so the waits
+    must span minutes rather than seconds.
+    """
+    fetch = fetch or _fetch
     for attempt in range(attempts):
         try:
-            return _fetch(url)
+            return fetch(url)
         except Exception as exc:  # network or 5xx: the API is known to be flaky
             if attempt == attempts - 1:
                 raise
-            print(f"retry {attempt + 1}: {exc}", file=sys.stderr)
-            time.sleep(3 * (attempt + 1))
+            delay = base_delay * 2 ** attempt
+            print(f"retry {attempt + 1} in {delay:g}s: {exc}", file=sys.stderr)
+            sleep(delay)
     raise RuntimeError("unreachable")
 
 
