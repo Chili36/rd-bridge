@@ -1653,6 +1653,13 @@
  },
  {
   "approval_status": "Approved",
+  "cas": "69327-76-0",
+  "name": "Buprofezin",
+  "pesticide_residue_linked": "Buprofezin ",
+  "substance_id": 486
+ },
+ {
+  "approval_status": "Approved",
   "cas": "69377-81-7 ",
   "name": "Fluroxypyr",
   "pesticide_residue_linked": "Fluroxypyr (sum of fluroxypyr, its salts, its esters, and its conjugates, expressed as fluroxypyr)",
@@ -7323,13 +7330,6 @@
  },
  {
   "approval_status": "Not approved",
-  "cas": "69327-76-0",
-  "name": "Buprofezin",
-  "pesticide_residue_linked": "Buprofezin ",
-  "substance_id": 486
- },
- {
-  "approval_status": "Not approved",
   "cas": "69335-91-7",
   "name": "Fluazifop",
   "pesticide_residue_linked": "Fluazifop-P (sum of all the constituent isomers of fluazifop, its esters and its conjugates, expressed as fluazifop)",
@@ -10141,13 +10141,6 @@
   "name": "Teflubenzuron",
   "pesticide_residue_linked": "Teflubenzuron ",
   "substance_id": 783
- },
- {
-  "approval_status": "Not approved",
-  "cas": null,
-  "name": "Tetflupyrolimet",
-  "pesticide_residue_linked": "Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005",
-  "substance_id": 1594
  },
  {
   "approval_status": "Pending",
