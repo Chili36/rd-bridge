@@ -1,7 +1,7 @@
 # Data provenance, reuse and attribution
 
 The **software** in `rd_bridge/`, `tests/` (Python files), workflow files and
-other original code is released under the [MIT license](LICENSE). **The
+other original code is released under the [EUPL-1.2](LICENSE) (see [NOTICE](NOTICE)). **The
 third-party data and documentation from which the reference JSON files are
 derived are not covered by that software license.**
 
@@ -39,7 +39,7 @@ compliance with maximum residue levels.
 
 When redistributing or building upon this project, acknowledge:
 
-- **rd-bridge contributors**, `rd-bridge`, reference dataset and mapping code,
+- **David Foster**, `rd-bridge`, reference dataset and mapping code,
   https://github.com/Chili36/rd-bridge (identify the commit and snapshot date);
 - **European Commission, DG SANTE**, EU Pesticides Database (source EU
   pesticide-residue and active-substance definitions);

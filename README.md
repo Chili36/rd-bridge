@@ -121,6 +121,6 @@ Model-assisted interpretation is source-informed: all existing EU RD texts are b
 
 ## Sources, reuse and documentation
 
-The **European Commission's EU Pesticides Database** provides the residue definitions and their product scopes. **EFSA's PARAM catalogue** provides the reporting terms and codes. rd-bridge connects these sources into a derived, non-official reference. The software is [MIT licensed](LICENSE); see [data provenance and reuse conditions](DATA_SOURCES.md) for upstream acknowledgments and licenses.
+The **European Commission's EU Pesticides Database** provides the residue definitions and their product scopes. **EFSA's PARAM catalogue** provides the reporting terms and codes. rd-bridge connects these sources into a derived, non-official reference. Copyright (c) 2026 David Foster. The software is licensed under the [EUPL-1.2](LICENSE) and the project's data contributions under CC BY 4.0 ([NOTICE](NOTICE)); see [data provenance and reuse conditions](DATA_SOURCES.md) for upstream acknowledgments and licenses.
 
 Further documentation: [mapping methods](docs/MAPPING_METHOD.md) and [2024 validation and limitations](reports/monitoring_2024.md).
