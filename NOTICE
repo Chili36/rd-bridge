@@ -1,0 +1,14 @@
+rd-bridge
+Copyright (c) 2026 David Foster
+
+The software (rd_bridge/, tests/, scripts/, workflow files and other original
+code) is licensed under the European Union Public Licence v. 1.2 (EUPL-1.2);
+see LICENSE. Versions published before this change were released under the MIT
+licence and remain available under it.
+
+The project's own data contributions in data/ are licensed under Creative
+Commons Attribution 4.0 International (CC BY 4.0). European Commission and EFSA
+source material keeps its own reuse conditions; see DATA_SOURCES.md.
+
+You must keep this notice and the copyright notices in redistributed copies and
+in derivative works.
