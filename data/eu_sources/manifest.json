@@ -90,7 +90,7 @@
    ],
    "page_count": 48,
    "row_count": 4797,
-   "sha256": "57e09ccc0a96fa6cba8333d8003212b2b813baf232623ee9db5e8bd5ad30c5dc",
+   "sha256": "28bdb9beeeb88489cc29992b2499b62ae86d6e1edec21845a393e30d48ac1bd2",
    "url": "https://api.datalake.sante.service.ec.europa.eu/sante/pesticides/active-substances?format=json&api-version=v3.0"
   },
   "residues": {

@@ -177267,7 +177267,7 @@
   "classification_reg_1272": "Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Skin Sens. 1 - H317",
   "corms": null,
   "expiry_date": null,
-  "legislations_actives": null,
+  "legislations_actives": "<a href=\"http://data.europa.eu/eli/reg_impl/2024/425/oj \">Reg. (EU) 2024/425</a>",
   "legislations_old": "<a href=\"http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32008D0934:EN:NOT\">2008/934</a>",
   "low_risk_active_substance": "No",
   "pest_res_linked_annex": null,
