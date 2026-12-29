@@ -3005,6 +3005,13 @@
  {
   "approval_status": "Approved",
   "cas": "No CAS allocated",
+  "name": "Trichoderma harzianum T78",
+  "pesticide_residue_linked": "Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005",
+  "substance_id": 1455
+ },
+ {
+  "approval_status": "Approved",
+  "cas": "No CAS allocated",
   "name": "Urtica spp.",
   "pesticide_residue_linked": "Urtica spp.",
   "substance_id": 1224
@@ -10635,13 +10642,6 @@
  {
   "approval_status": "Pending",
   "cas": "No CAS allocated",
-  "name": "Trichoderma harzianum T78",
-  "pesticide_residue_linked": "Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005",
-  "substance_id": 1455
- },
- {
-  "approval_status": "Pending",
-  "cas": "No CAS allocated",
   "name": "Verticillium nonalfalfae strain Vert56",
   "pesticide_residue_linked": "Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005",
   "substance_id": 1338
@@ -10708,6 +10708,13 @@
   "name": "Beauveria bassiana S146",
   "pesticide_residue_linked": "Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005",
   "substance_id": 1576
+ },
+ {
+  "approval_status": "Pending",
+  "cas": null,
+  "name": "Fortibiom",
+  "pesticide_residue_linked": "Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005",
+  "substance_id": 1580
  },
  {
   "approval_status": "Pending",
